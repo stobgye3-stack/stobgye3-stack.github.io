@@ -6,7 +6,6 @@ window.SONAM_PROFILE = {
   title: 'Applied Economist and Lecturer',
   location: 'Melbourne, Australia',
   affiliations: ['Kaplan Business School', 'National Academy of Professional Studies'],
-  photo: 'assets/portrait.webp',
   email: 'sonamtobgyeyezer@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sonam-tobgye-70404819/',
   cv: 'assets/Sonam_Tobgye_Academic_CV.pdf',

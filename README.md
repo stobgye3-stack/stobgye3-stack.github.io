@@ -1,37 +1,19 @@
-# Dr Sonam Tobgye — academic website
+# Dr Sonam Tobgye — academic research website
 
-Modern, accessible, responsive, static academic website based on the supplied December 2026 CV. Built for GitHub Pages with no build tools or paid hosting.
+A standalone, responsive academic site styled after a traditional academic faculty profile. It uses an original design; no photographs or copyrighted images from reference sites are included.
 
-## Files
-- `index.html`: website structure and navigation
-- `styles.css`: colours, fonts, spacing and responsive design
-- `profile.js`: **edit this to update almost all content**, including publications, editorial statuses, appointments and photo path
-- `script.js`: populates the site from `profile.js` (normally leave unchanged)
-- `assets/portrait.webp`: **original, unmodified photograph** supplied for the website
-- `assets/Sonam_Tobgye_Academic_CV.pdf`: downloadable CV
-- `assets/Sonam_Tobgye_Academic_CV.docx`: editable source CV
+## Publish on your existing GitHub Pages website
 
-## Preview
-Double-click `index.html` or serve the folder locally with `python -m http.server 8000`, then visit `http://localhost:8000`.
+1. Back up your existing `stobgye3-stack.github.io` repository using **Code → Download ZIP**.
+2. Open this package. Upload and overwrite `index.html`, `styles.css`, `script.js`, `profile.js`, and `README.md` in the **root** of the repository.
+3. Inside the repository's `assets` folder, upload/overwrite `Sonam_Tobgye_Academic_CV.pdf`. You can remove the old portrait image files if you do not want them stored publicly anymore.
+4. Commit all changes to `main` and check **Actions** for a completed Pages deployment.
+5. Open `https://stobgye3-stack.github.io/` and hard-refresh.
 
-## Replace the existing website
-1. In your current GitHub repository `stobgye3-stack/stobgye3-stack.github.io`, use **Code → Download ZIP** to back up the current version.
-2. Download and unzip the new website package.
-3. Upload the **contents** of this folder to the root of the `main` branch. Replace corresponding files, and ensure `assets/portrait.webp` and both CV files are included.
-4. Commit changes to `main`.
-5. In **Actions**, verify the Pages deployment succeeded. Visit `https://stobgye3-stack.github.io/` and hard-refresh.
+## Edit it yourself
 
-### Important when updating an existing repository
-GitHub's upload interface may not overwrite an existing file in all workflows. If it says the file already exists, open the existing file, click the pencil to edit/paste its replacement contents, or use GitHub Desktop to replace all matching files locally and commit/push.
+Edit `profile.js` for your introduction, research, publications, manuscripts, teaching, academic experience, and awards. Keep punctuation, commas, quotation marks and brackets as they are. Research paper status must be moved to the proper array or have a current status (`Revise and resubmit`, `Under peer review`, or `Submitted`). To update your academic CV, replace the PDF in `assets` without changing its filename.
 
-## Edit content
-Open `profile.js` and click the pencil icon on GitHub. Modify **only the text between quotes** for simple edits. To add items, copy the structure of an existing object in the matching array (e.g. `publications`, `manuscripts`, or `appointments`). Each object needs comma separators. Commit changes and wait until Pages deploys.
+Edit `styles.css` for visual changes. The primary blue theme colour is `--blue` near the top. Page markup is in `index.html`. Do not edit `script.js` unless adding new functions.
 
-The homepage photograph uses `photo: 'assets/portrait.webp'`. This is the supplied natural photograph, not the illustrative AI mockup.
-
-## Editorial and privacy notes
-Publication entries and manuscript editorial statuses reflect the uploaded CV as of December 2026; review them when decisions change. Manuscripts are kept separate from published articles. The 2027 article is listed as it appears in the uploaded CV. Review whether its bibliographic status is correct for public display before publishing.
-
-Mobile number, referee addresses and personal work-rights/driver-licence details are not included on the public site.
-
-No reference to the inspiration website or its author is included.
+Content is based on the four-page Sonam_Tobgye_Academic_CV.docx supplied December 2026. Review the year 2027 article bibliographic details and editorial statuses when they change. The site's design does not depend on external images. Google Fonts are optional; it falls back to standard serif and sans-serif fonts.
