@@ -1,73 +1,71 @@
-/* EDIT THIS FILE to update publications, teaching, credentials and contact information.
-   Statuses are based on the CV supplied 15 November 2026; update when decisions change.
-   Journal ranking labels are deliberately not shown until independently verified. */
+/* EDIT THIS FILE for ongoing updates. Keep quotation marks, commas, and brackets intact.
+   Content based on Sonam_Tobgye_Academic_CV.docx supplied December 2026.
+   Manuscript statuses and publication information must be kept current. */
 window.SONAM_PROFILE = {
-  name: 'Sonam Tobgye',
-  credentials: 'PhD',
-  position: 'Lecturer · Applied Economist',
-  institution: 'Kaplan Business School',
+  name: 'Dr Sonam Tobgye',
+  title: 'Applied Economist and Lecturer',
   location: 'Melbourne, Australia',
-  photo: photo: 'assets/8C299C7A-020C-4742-B0A2-D4CF9545E490.PNG', // Add your own JPG with this filename; placeholder displays otherwise.
-  introduction: 'I study economic inequality, health and development, and apply quantitative methods to real-world questions in policy and business.',
-  bio: [
-    'I am a Melbourne-based lecturer, applied economist and policy analyst, bringing more than a decade of experience across higher education, quantitative research and public-sector policy and audit roles.',
-    'My research interests span gender and health inequality, applied econometrics, machine learning, hydropower and energy security, and fiscal resilience. I hold a PhD in Economics from RMIT University (2024), an MPhil from Monash University (2020) and an MA in International and Development Economics from HTW Berlin (2013).',
-    'Before entering academia, I worked in senior research, policy and public-sector audit roles in Bhutan. That experience continues to inform my interest in research that contributes to informed decisions.'
+  affiliations: ['Kaplan Business School', 'National Academy of Professional Studies'],
+  photo: 'assets/portrait.webp',
+  email: 'sonamtobgyeyezer@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/sonam-tobgye-70404819/',
+  cv: 'assets/Sonam_Tobgye_Academic_CV.pdf',
+  intro: 'I study wage inequality, health and economic development in Bhutan using applied econometrics and machine learning. I teach economics, forecasting and business analytics in Melbourne.',
+  bio: 'I am an applied economist and lecturer based in Melbourne. My research examines inequality, health and development, alongside emerging work in fiscal vulnerability, energy security and machine learning. Before my academic appointments, I held senior economic policy and public audit positions in Bhutan, shaping my commitment to evidence-informed decision-making.',
+  researchAreas: ['Applied economics', 'Gender and health inequality', 'Economic development', 'Forecasting and machine learning', 'Fiscal resilience', 'Hydropower and energy security'],
+  stats: [
+    {value:'2', label:'Peer-reviewed articles'},
+    {value:'9', label:'Research manuscripts'},
+    {value:'11+', label:'Years in policy, audit and higher education'}
   ],
-  teachingPhilosophy: 'My approach links economic and statistical theory to authentic datasets, business problems and policy decisions, with an emphasis on inclusive teaching, analytical tools and constructive feedback.',
-
-  contact: { email: 'stobgye3@gmail.com', linkedin: 'https://www.linkedin.com/in/sonam-tobgye-70404819/' },
-  interests: ['Applied economics', 'Gender & health inequality', 'Machine learning', 'Energy & hydropower', 'Fiscal risk & forecasting', 'Economic policy'],
-  teaching: [
-    {institution:'Kaplan Business School', role:'Lecturer · Melbourne', period:'2023–present', courses:['Quantitative Analysis (STAM4000)','Artificial Intelligence and Machine Learning (DATA4800)','Data-Driven Decision Making & Forecasting (DATA4400)','Economics (ECOM4000)','Capstone Project (DATA6000)','Skills for Numerical Analysis (BUS109)','Quantitative Analysis (BUS208)'], note:'Subject coordinator: DATA4400'},
-    {institution:'National Academy of Professional Studies',role:'MBA Lecturer · Melbourne',period:'2025–present',courses:['Managerial Economics (ECO501)','Business Communication (MGT501)','Basic Economics (EC101)'],note:'Teaching and subject coordination'},
-    {institution:'RMIT University',role:'Sessional teaching · Melbourne',period:'2021–present',courses:['Business Statistics (ECON1030)','Understanding the Business Environment (BUSM2562)']},
-    {institution:'University of Melbourne',role:'Sessional teaching · Melbourne',period:'2024',courses:['Market and Business Research (MKTG2004)']}
+  publications: [
+    {year:'2027', authors:'Tobgye, S., Feeny, S., & Srivastava, P.', title:'Alcohol, tobacco and areca nut: Interrelated household participation and expenditure patterns in Bhutan', journal:'International Journal of Drug Policy', details:'160, Article 105655', doi:'https://doi.org/10.1016/j.drugpo.2026.105655'},
+    {year:'2026', authors:'Tobgye, S., Feeny, S., & Srivastava, P.', title:'Gender wage inequality in Bhutan: Regional and distributional decompositions', journal:'Journal of Asian Economics', details:'106, Article 102258', doi:'https://doi.org/10.1016/j.asieco.2026.102258'}
   ],
-  published: [
-    {authors:'Tobgye, S., Feeny, S., & Srivastava, P.',year:'2026',title:'Gender wage inequality in Bhutan: Regional and distributional decompositions',journal:'Journal of Asian Economics',detail:'Article 102258',status:'Published',doi:''}
+  manuscripts: [
+    {status:'Revise and resubmit', authors:'Tobgye, S., Feeny, S., & Srivastava, P.', title:'Predicting adolescent psychological distress in Bhutan: A machine learning approach', journal:'Cambridge Prisms: Global Mental Health'},
+    {status:'Revise and resubmit', authors:'Tobgye, S.', title:'Forecast-based seasonal electricity security assessment for hydropower-dependent utility planning: Evidence from Bhutan', journal:'Utilities Policy'},
+    {status:'Under peer review', authors:'Tobgye, S., & Srivastava, P.', title:'Using risk information to inform adolescent tobacco prevention: Evidence from 19 countries', journal:'Health Economics'},
+    {status:'Under peer review', authors:'Tobgye, S.', title:'Visual sentiment, credit cycles, and financial fragility: Evidence from the United States', journal:'International Journal of Finance & Economics'},
+    {status:'Under peer review', authors:'Tobgye, S.', title:'Beyond income: Financial difficulty and capability well-being in US and Dutch survey samples', journal:'International Journal of Community Well-Being'},
+    {status:'Under peer review', authors:'Tobgye, S.', title:'Beyond early warning: Machine learning and robust fiscal decisions in developing countries', journal:'Computational Economics'},
+    {status:'Under peer review', authors:'Tobgye, S.', title:'Does outcome measurement matter for forecasting? Evidence from fiscal vulnerability in developing economies', journal:'Quality & Quantity'},
+    {status:'Under peer review', authors:'Tobgye, S.', title:'The hydropower paradox: Renewable resource abundance and seasonal electricity import dependence in Bhutan', journal:'Environmental Economics and Policy Studies'},
+    {status:'Submitted', authors:'Tobgye, S.', title:'Global financial stress, uneven adjustment: The role of domestic vulnerability in South Asia', journal:'Journal of the Asia Pacific Economy'}
   ],
-  revision: [
-    {authors:'Tobgye, S., Feeny, S., & Srivastava, P.',year:'2026',title:'Alcohol, tobacco and areca nut: Interrelated household participation and expenditure patterns in Bhutan',journal:'International Journal of Drug Policy',status:'Revise and resubmit'},
-    {authors:'Tobgye, S., Feeny, S., & Srivastava, P.',year:'2026',title:'Predicting adolescent psychological distress in Bhutan: A machine learning approach',journal:'Cambridge Prisms: Global Mental Health',status:'Revise and resubmit'}
-  ],
-  review: [
-    {authors:'Tobgye, S., & Srivastava, P.',year:'2026',title:'Using risk information to inform adolescent tobacco prevention: Evidence from 19 countries',journal:'Health Economics',status:'Under review'},
-    {authors:'Tobgye, S., & Srivastava, P.',year:'2026',title:'Forecast-based seasonal electricity security assessment for hydropower-dependent utility planning: Evidence from Bhutan',journal:'Utilities Policy',status:'Under review'},
-    {authors:'Tobgye, S.',year:'2026',title:'Visual sentiment, credit cycles, and financial fragility: Evidence from the United States',journal:'International Journal of Finance & Economics',status:'Under review'},
-    {authors:'Tobgye, S.',year:'2026',title:'Beyond income: Financial difficulty and capability well-being in US and Dutch survey samples',journal:'Applied Research in Quality of Life',status:'With editor'},
-    {authors:'Tobgye, S.',year:'2026',title:'Beyond early warning: Machine learning and robust fiscal decisions in developing countries',journal:'Computational Economics',status:'With editor'},
-    {authors:'Tobgye, S.',year:'2026',title:'Does outcome measurement matter for forecasting? Evidence from fiscal vulnerability in developing economies',journal:'Quality & Quantity',status:'With editor'},
-    {authors:'Tobgye, S.',year:'2026',title:'The hydropower paradox: Seasonal electricity import dependence in renewable-electricity-exporting Bhutan',journal:'Energy for Sustainable Development',status:'Submitted'}
-  ],
-  reports: [
-    {authors:'Chewang, U., & Tobgye, S.',year:'2018',title:'Import substitution and export diversification strategy for Bhutan: A perspective',journal:'Royal Research and Advisory Council'},
-    {authors:'Chewang, U., & Tobgye, S.',year:'2017',title:'Diversification in agriculture sector: Vehicle to sustained economic growth and social prosperity',journal:'Royal Research and Advisory Council'},
-    {authors:'Chewang, U., Tobgye, S., & Dorji, T.',year:'2017',title:'Mineral development choice for Bhutan',journal:'Royal Research and Advisory Council'},
-    {authors:'Chewang, U., & Tobgye, S.',year:'2016',title:'Understanding the land policy of Bhutan: A perspective',journal:'Royal Research and Advisory Council'},
-    {authors:'Chewang, U., & Tobgye, S.',year:'2016',title:'Overall analysis of hydropower development in Bhutan with emphasis on sustainability issues',journal:'Royal Research and Advisory Council'}
-  ],
-  experience: [
-    {title:'Lecturer',where:'Kaplan Business School · Melbourne',period:'2023–present'},
-    {title:'MBA Lecturer',where:'National Academy of Professional Studies · Melbourne',period:'2025–present'},
-    {title:'Sessional teaching',where:'RMIT University · Melbourne',period:'2021–present'},
-    {title:'Sessional teaching',where:'University of Melbourne',period:'2024'},
-    {title:'Deputy Chief Research Officer (Economist)',where:'Royal Research and Advisory Council · Bhutan',period:'2015–2017'},
-    {title:'Deputy Chief Audit Officer',where:'Royal Audit Authority · Bhutan',period:'2013–2015'},
-    {title:'Senior Audit Officer',where:'Royal Audit Authority · Bhutan',period:'2005–2012'}
+  teachingAreas: ['Economics', 'Forecasting', 'Quantitative Analysis', 'Artificial Intelligence and Machine Learning', 'Business Analytics'],
+  appointments: [
+    {institution:'Kaplan Business School', role:'Lecturer and subject coordinator', dates:'Mar 2023 – present', description:'Coordinate DATA4400; teach economics, quantitative analysis, forecasting, machine learning, AI programming for business analytics, capstone projects and undergraduate quantitative subjects.', courses:'DATA4400 · ECOM4000 · STAM4000 · DATA4800 · DATA5000 · DATA6000 · BUS109 · BUS208', rating:'2026 teaching evaluation average: approximately 4.75/5 (130 responses, six classes).'},
+    {institution:'National Academy of Professional Studies', role:'Lecturer and subject coordinator', dates:'Sep 2025 – present', description:'Teach and coordinate Managerial Economics, Business Communication and Basic Economics, including blended and online delivery.', courses:'ECO501 · MGT501 · ECO101', rating:'2026 teaching evaluation average: approximately 4.85/5 (79 responses, five classes).'},
+    {institution:'RMIT University', role:'Sessional academic', dates:'Feb 2021 – Dec 2024', description:'Tutored Business Statistics and Understanding the Business Environment.', courses:'ECON1030 · BUSM2562'},
+    {institution:'University of Melbourne', role:'Sessional academic', dates:'Feb – Jul 2024', description:'Taught Market and Business Research tutorials, with SPSS-based quantitative analysis and research design.', courses:'MKTG20004'}
   ],
   education: [
-    {title:'PhD in Economics',where:'RMIT University',period:'2024'},
-    {title:'MPhil in Economics',where:'Monash University',period:'2020'},
-    {title:'MA, International and Development Economics',where:'HTW Berlin University of Applied Sciences',period:'2013'},
-    {title:'Postgraduate Diploma, Environmental Management',where:'Maastricht School of Management',period:'2009'},
-    {title:'Postgraduate studies, Financial Management',where:'Royal Institute of Management, Bhutan',period:'2004'},
-    {title:'BA (Honours), Economics',where:'Sherubtse College, Bhutan',period:'2002'}
+    {degree:'PhD in Economics', institution:'RMIT University, Australia', year:'2024', note:'Thesis: Three Essays on Gender and Health Inequality in Bhutan'},
+    {degree:'Master of Philosophy in Economics', institution:'Monash University, Australia', year:'2020'},
+    {degree:'Master of Arts in International and Development Economics', institution:'HTW Berlin University of Applied Sciences, Germany', year:'2013'},
+    {degree:'Postgraduate Diploma in Environmental Management', institution:'Maastricht School of Management, Netherlands', year:'2009'},
+    {degree:'Postgraduate studies in Financial Management', institution:'Royal Institute of Management, Bhutan', year:'2004'},
+    {degree:'Bachelor of Arts (Honours) in Economics', institution:'Sherubtse College, Bhutan', year:'2002'}
   ],
-  awards: [
-    'Vice-Chancellor’s PhD Scholarship · RMIT University (2020–2024)',
-    'Best HDR Milestone Paper Award · RMIT University (2020)',
-    'Policy impact report commendations · Bhutan (2016 & 2018)',
-    'Auditor General’s awards for outstanding audit reports · Bhutan (multiple years)'
+  policyRoles: [
+    {role:'Deputy Chief Research Officer (Economist)', organisation:'Royal Research and Advisory Council, His Majesty’s Secretariat', dates:'Dec 2015 – Dec 2017', description:'Macroeconomic research and government policy advice on fiscal incentives, agriculture, land reform and hydropower.'},
+    {role:'Deputy Chief Audit Officer', organisation:'Royal Audit Authority', dates:'Jan 2013 – Nov 2015', description:'Led audits of state-owned financial institutions and corporations; developed audit programmes.'},
+    {role:'Senior Audit Officer', organisation:'Royal Audit Authority', dates:'Jan 2005 – Dec 2012', description:'Led performance and thematic audits and communicated findings on public-resource efficiency.'}
+  ],
+  reports: [
+    {year:'2018', title:'Import substitution and export diversification strategy for Bhutan: A perspective', authors:'Chewang, U., & Tobgye, S.'},
+    {year:'2017', title:'Diversification in agriculture sector: Vehicle to sustained economic growth and social prosperity', authors:'Chewang, U., & Tobgye, S.'},
+    {year:'2017', title:'Mineral development choice for Bhutan', authors:'Chewang, U., Tobgye, S., & Dorji, T.'},
+    {year:'2016', title:'Understanding the land policy of Bhutan: A perspective', authors:'Chewang, U., & Tobgye, S.'},
+    {year:'2016', title:'Overall analysis of hydropower development in Bhutan with emphasis on sustainability issues', authors:'Chewang, U., & Tobgye, S.'}
+  ],
+  recognition: [
+    {year:'2026', title:'Academic Excellence Award', org:'National Academy of Professional Studies'},
+    {year:'2024', title:'HDR Peer Review Journal Write-up Support Scheme', org:'RMIT University'},
+    {year:'2020', title:'Best HDR Milestone Paper Award', org:'RMIT University'},
+    {year:'2020–2024', title:'Vice-Chancellor’s PhD Scholarship', org:'RMIT University'},
+    {year:'2018–2019', title:'Monash Graduate and Departmental Scholarships', org:'Monash University'},
+    {year:'2012–2013', title:'DAAD Scholarship', org:'HTW Berlin University of Applied Sciences'}
   ]
 };

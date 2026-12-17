@@ -1,42 +1,37 @@
-# Sonam Tobgye — Modern academic website
+# Dr Sonam Tobgye — academic website
 
-A standalone, responsive academic website. Built from the CV supplied 15 November 2026 and prepared for GitHub Pages. No WordPress, database, hosting fee, or build tools are necessary.
+Modern, accessible, responsive, static academic website based on the supplied December 2026 CV. Built for GitHub Pages with no build tools or paid hosting.
 
-## Preview before publishing
+## Files
+- `index.html`: website structure and navigation
+- `styles.css`: colours, fonts, spacing and responsive design
+- `profile.js`: **edit this to update almost all content**, including publications, editorial statuses, appointments and photo path
+- `script.js`: populates the site from `profile.js` (normally leave unchanged)
+- `assets/portrait.webp`: **original, unmodified photograph** supplied for the website
+- `assets/Sonam_Tobgye_Academic_CV.pdf`: downloadable CV
+- `assets/Sonam_Tobgye_Academic_CV.docx`: editable source CV
 
-Double-click `index.html` on your computer, or run a simple local web server in this folder. The site works without installation; Google Fonts will load when connected to the internet.
+## Preview
+Double-click `index.html` or serve the folder locally with `python -m http.server 8000`, then visit `http://localhost:8000`.
 
-## Make edits yourself (the easy way)
+## Replace the existing website
+1. In your current GitHub repository `stobgye3-stack/stobgye3-stack.github.io`, use **Code → Download ZIP** to back up the current version.
+2. Download and unzip the new website package.
+3. Upload the **contents** of this folder to the root of the `main` branch. Replace corresponding files, and ensure `assets/portrait.webp` and both CV files are included.
+4. Commit changes to `main`.
+5. In **Actions**, verify the Pages deployment succeeded. Visit `https://stobgye3-stack.github.io/` and hard-refresh.
 
-Open `profile.js` in GitHub and click the pencil button. Update the text between the quote marks, then choose **Commit changes**. Leave punctuation such as commas, square brackets, and curly braces intact. The site uses `profile.js` to populate the biography, teaching, research and education sections.
+### Important when updating an existing repository
+GitHub's upload interface may not overwrite an existing file in all workflows. If it says the file already exists, open the existing file, click the pencil to edit/paste its replacement contents, or use GitHub Desktop to replace all matching files locally and commit/push.
 
-- **Your short introduction and biography:** `introduction` and `bio` at the beginning of `profile.js`.
-- **New teaching subjects:** the `courses` list within the appropriate `teaching` item.
-- **New published article:** insert an item in the `published` list. Add a `doi` field with a full `https://doi.org/...` link when available.
-- **Research status change:** move the manuscript object from `revision` or `review` to `published` when formally accepted/published, and update its status accurately. `review` includes papers with an editor, under review or newly submitted.
-- **Email, LinkedIn:** edit `contact`.
-- **Theme, layout and spacing:** `styles.css` (only when changing design).
-- **Page structure and navigation:** `index.html`.
+## Edit content
+Open `profile.js` and click the pencil icon on GitHub. Modify **only the text between quotes** for simple edits. To add items, copy the structure of an existing object in the matching array (e.g. `publications`, `manuscripts`, or `appointments`). Each object needs comma separators. Commit changes and wait until Pages deploys.
 
-## Add your own professional photograph
+The homepage photograph uses `photo: 'assets/portrait.webp'`. This is the supplied natural photograph, not the illustrative AI mockup.
 
-1. Choose a portrait you own and are comfortable displaying publicly.
-2. Crop a good-quality photograph vertically (about 4:5 aspect ratio).
-3. Name the file `portrait.jpg` and upload it into the `assets` folder in your GitHub repository.
-4. The website automatically displays it. Until then, a clean initials placeholder appears, without broken-image icons. Alternatively, edit the `photo` path in `profile.js` if the filename is different.
+## Editorial and privacy notes
+Publication entries and manuscript editorial statuses reflect the uploaded CV as of December 2026; review them when decisions change. Manuscripts are kept separate from published articles. The 2027 article is listed as it appears in the uploaded CV. Review whether its bibliographic status is correct for public display before publishing.
 
-## Publish / replace your existing GitHub Pages site
+Mobile number, referee addresses and personal work-rights/driver-licence details are not included on the public site.
 
-Your GitHub account is `stobgye3-stack` and the user-site repository is `stobgye3-stack.github.io`.
-
-1. Open https://github.com/stobgye3-stack/stobgye3-stack.github.io
-2. Optional but recommended: before replacing anything, download a backup of the current repository using **Code → Download ZIP**.
-3. Extract this ZIP. In GitHub, use **Add file → Upload files**. Upload all the files and the `assets` folder contents from the extracted package **not the ZIP itself**. For files with the same names, GitHub will update them; GitHub may require you to drag files into the upload interface. If upload refuses replacement, open the file, choose the pencil icon, paste the new contents and commit, or use GitHub Desktop.
-4. Make sure `index.html`, `styles.css`, `script.js`, and `profile.js` appear at repository top level, and that `assets/favicon.svg` and later `assets/portrait.jpg` are in the `assets` directory.
-5. Commit changes to `main`. Check **Settings → Pages** uses **Deploy from a branch / main / (root)**. Visit https://stobgye3-stack.github.io/ once the Pages deployment reports success.
-
-### Notes on source accuracy and privacy
-
-The 2026 journal paper and manuscript statuses are taken from the supplied CV, with duplicated tobacco-prevention submission removed. Publication data may evolve; please check before circulating. The public version does not include your telephone number, referee contact details, immigration/work-rights information, or the personal details listed in the last section of the CV. Journal rank claims are not displayed.
-
-This website contains no references to the example site's creator. All source files are included and editable.
+No reference to the inspiration website or its author is included.
